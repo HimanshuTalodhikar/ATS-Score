@@ -1,0 +1,5 @@
+John Doe
+Software Engineer
+Experience: 2 years in Python and React.
+Skills: Python, React, JavaScript, SQL.
+Education: BS in Computer Science.
